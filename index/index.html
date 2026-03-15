@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login page</title>
+<link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<link rel="shortcut icon" href="/assets/logo.png" type="image/x-icon">
+</head>
+<body class=" min-h-screen max-w-md mx-auto ">
+  <div>
+    <img src="/assets/Logo-full.png" alt="" class="mx-auto py-10 pt-40 pr-10">
+  </div>
+    
+    <div class="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl mx-auto ">
+      <div class="card-body h-100 py-15">
+        <fieldset class="fieldset">
+          <label class="label font-bold text-black text-[15px]">Mobile Number</label>
+          
+          <input id="input-number" maxlength="11" type="email" class="input rounded-full" placeholder="Enter your number" />
+          <br>
+          <label class="label font-bold text-black text-[15px]">4 Digit Pin</label>
+          
+          <input id="input-pass" maxlength="4" type="password" class="input rounded-full" placeholder="Enter 4 Digit Pin" />
+          <br>
+          <button id="Login-btn" class="btn btn-neutral mt-4 bg-[#3B25C1] rounded-full">Login</button>
+        </fieldset>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="/js/app.js"></script>
+</body>
+</html>
